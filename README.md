@@ -1,4 +1,3 @@
-@"
 # Música Favorita
 
 Aplicación CRUD para gestionar artistas y canciones favoritas, construida con **Laravel + React + Inertia.js + Vite + Tailwind CSS**.
@@ -32,15 +31,14 @@ Aplicación CRUD para gestionar artistas y canciones favoritas, construida con *
 
 ## Instalación
 
-\`\`\`bash
-git clone https://github.com/TU-USUARIO/musica-favorita.git
+```bash
+git clone https://github.com/JacquelinVelazquez/musica-favorita.git
 cd musica-favorita
 composer install
 npm install
 cp .env.example .env
 php artisan key:generate
-# Configura tu base de datos en .env
 php artisan migrate
 npm run build
 php artisan serve
-\`\`\`
+```
