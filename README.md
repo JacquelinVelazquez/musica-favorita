@@ -42,3 +42,7 @@ php artisan migrate
 npm run build
 php artisan serve
 ```
+
+## Autor
+
+Jacquelin Velázquez
